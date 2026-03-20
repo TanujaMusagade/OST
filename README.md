@@ -1,8 +1,13 @@
-# Hi there
+# My developer portfolio
 ## About me
-hi i am just learning **Markdown** and *customizing* my Github profile.
-check out [ Markdown Guide](  https://www.markdownguide.org/cheat-sheet/) for ore tips
-<p align ="center">
-<b> This text is bold inside HTML</b><br>
-<i> And this is italic using HTML</i>
-</p>
+I am aspiring developer passionate about learning new technologies and building cool projects.
+---
+### Projects
+**Project One**
+A simple app I built to practice swiftUI.
+**Project two**
+A fun side project experimenting with APIs.
+---
+### Contact
+you can reach me on [ LinkedIn]( https://linked.com) or check out my code on [ Github]( https://github.com).
+
